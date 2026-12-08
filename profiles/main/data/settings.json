@@ -16,7 +16,7 @@
     "editor.codeActionsOnSave": {
       "source.organizeImports": "explicit"
     },
-    "editor.inlayHints.enabled": "on"
+    "editor.inlayHints.enabled": "onUnlessPressed"
   },
 
   "go.formatTool": "default",
@@ -54,7 +54,7 @@
   "[rust]": {
     "editor.formatOnSave": true,
     "editor.defaultFormatter": "rust-lang.rust-analyzer",
-    "editor.inlayHints.enabled": "on"
+    "editor.inlayHints.enabled": "onUnlessPressed"
   },
 
   "rust-analyzer.cargo.allTargets": true,
@@ -188,5 +188,6 @@
   ],
   "rust-analyzer.numThreads": null,
   "rust-analyzer.interpret.tests": false,
-  "terminal.external.linuxExec": ""
+  "terminal.external.linuxExec": "",
+  "workbench.startupEditor": "none"
 }
