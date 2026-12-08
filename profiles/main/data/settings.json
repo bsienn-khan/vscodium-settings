@@ -1,0 +1,195 @@
+
+{
+  // ==========================================================
+  // GO
+  // ==========================================================
+
+  "[go]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    },
+    "editor.inlayHints.enabled": "on"
+  },
+
+  "go.formatTool": "default",
+  "gopls": {
+    "formatting.gofumpt": true,
+
+    "ui.diagnostic.staticcheck": true,
+    "ui.diagnostic.vulncheck": "Imports",
+
+    "analyses": {
+      "shadow": true,
+      "unusedparams": true,
+      "unusedwrite": true,
+      "nilness": true
+    },
+
+    "importShortcut": "Definition",
+
+    "semanticTokens": true,
+
+    "hints": {
+      "assignVariableTypes": true,
+      "compositeLiteralFields": true,
+      "compositeLiteralTypes": true,
+      "constantValues": true,
+      "functionTypeParameters": true,
+      "parameterNames": true,
+      "rangeVariableTypes": true
+    },
+
+    "codelenses": {
+      "test": true,
+      "generate": true,
+      "regenerate_cgo": true,
+      "tidy": true,
+      "upgrade_dependency": true,
+      "vendor": true,
+      "vulncheck": true
+    }
+  },
+
+  // ==========================================================
+  // RUST
+  // ==========================================================
+
+  "[rust]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.inlayHints.enabled": "on"
+  },
+
+  "rust-analyzer.cargo.allTargets": true,
+  "rust-analyzer.cargo.autoreload": true,
+  "rust-analyzer.cargo.buildScripts.enable": true,
+  "rust-analyzer.cargo.buildScripts.rebuildOnSave": true,
+
+  "rust-analyzer.procMacro.enable": true,
+  "rust-analyzer.procMacro.attributes.enable": true,
+
+  "rust-analyzer.checkOnSave": true,
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.check.allTargets": true,
+
+  "rust-analyzer.diagnostics.enable": true,
+  "rust-analyzer.diagnostics.experimental.enable": false,
+  "rust-analyzer.diagnostics.styleLints.enable": true,
+
+  // Inlay hints
+  "rust-analyzer.inlayHints.maxLength": null,
+  "rust-analyzer.inlayHints.renderColons": true,
+
+  "rust-analyzer.inlayHints.typeHints.enable": true,
+  "rust-analyzer.inlayHints.typeHints.hideInferredTypes": false,
+  "rust-analyzer.inlayHints.typeHints.hideClosureInitialization": false,
+  "rust-analyzer.inlayHints.typeHints.hideClosureParameter": false,
+  "rust-analyzer.inlayHints.typeHints.hideNamedConstructor": false,
+  "rust-analyzer.inlayHints.typeHints.location": "inline",
+
+  "rust-analyzer.inlayHints.parameterHints.enable": true,
+  "rust-analyzer.inlayHints.parameterHints.missingArguments.enable": true,
+
+  "rust-analyzer.inlayHints.genericParameterHints.const.enable": true,
+  "rust-analyzer.inlayHints.genericParameterHints.lifetime.enable": true,
+  "rust-analyzer.inlayHints.genericParameterHints.type.enable": true,
+
+  "rust-analyzer.inlayHints.implicitSizedBoundHints.enable": true,
+  "rust-analyzer.inlayHints.bindingModeHints.enable": true,
+
+  "rust-analyzer.inlayHints.lifetimeElisionHints.enable": "always",
+  "rust-analyzer.inlayHints.lifetimeElisionHints.useParameterNames": true,
+
+  "rust-analyzer.inlayHints.closureCaptureHints.enable": true,
+
+  "rust-analyzer.inlayHints.expressionAdjustmentHints.enable": "always",
+  "rust-analyzer.inlayHints.expressionAdjustmentHints.hideOutsideUnsafe": false,
+  "rust-analyzer.inlayHints.expressionAdjustmentHints.mode": "prefix",
+  "rust-analyzer.inlayHints.expressionAdjustmentHints.disableReborrows": true,
+
+  "rust-analyzer.inlayHints.implicitDrops.enable": "always",
+  "rust-analyzer.inlayHints.closureReturnTypeHints.enable": "always",
+  "rust-analyzer.inlayHints.closureStyle": "impl_fn",
+  "rust-analyzer.inlayHints.chainingHints.enable": true,
+
+  "rust-analyzer.inlayHints.closingBraceHints.enable": true,
+  "rust-analyzer.inlayHints.closingBraceHints.minLines": 20,
+
+  "rust-analyzer.inlayHints.discriminantHints.enable": "always",
+  "rust-analyzer.inlayHints.impliedDynTraitHints.enable": true,
+  "rust-analyzer.inlayHints.rangeExclusiveHints.enable": true,
+
+  // Imports
+  "rust-analyzer.imports.granularity.enforce": false,
+  "rust-analyzer.imports.prefix": "crate",
+  "rust-analyzer.imports.group.enable": true,
+
+  // Completion
+  "rust-analyzer.completion.autoAwait.enable": true,
+  "rust-analyzer.completion.autoDyn.enable": true,
+  "rust-analyzer.completion.autoIter.enable": true,
+  "rust-analyzer.completion.autoimport.enable": true,
+  "rust-analyzer.completion.autoself.enable": true,
+  "rust-analyzer.completion.callable.snippets": "fill_arguments",
+  "rust-analyzer.completion.fullFunctionSignatures.enable": true,
+  "rust-analyzer.completion.postfix.enable": true,
+  "rust-analyzer.completion.termSearch.enable": true,
+  "rust-analyzer.completion.termSearch.fuel": 1000,
+  "rust-analyzer.completion.limit": null,
+  "rust-analyzer.completion.turbofish.enable": true,
+
+  // Code lenses
+  "rust-analyzer.lens.enable": true,
+  "rust-analyzer.lens.implementations.enable": true,
+  "rust-analyzer.lens.references.adt.enable": true,
+  "rust-analyzer.lens.references.enumVariant.enable": true,
+  "rust-analyzer.lens.references.method.enable": true,
+  "rust-analyzer.lens.references.trait.enable": true,
+  "rust-analyzer.lens.run.enable": true,
+  "rust-analyzer.lens.debug.enable": true,
+  "rust-analyzer.lens.updateTest.enable": true,
+
+  // Hover
+  "rust-analyzer.hover.documentation.enable": true,
+  "rust-analyzer.hover.documentation.keywords.enable": true,
+  "rust-analyzer.hover.documentation.links.enable": true,
+  "rust-analyzer.hover.actions.enable": true,
+  "rust-analyzer.hover.actions.references.enable": true,
+  "rust-analyzer.hover.actions.implementations.enable": true,
+  "rust-analyzer.hover.actions.gotoTypeDef.enable": true,
+  "rust-analyzer.hover.actions.run.enable": true,
+  "rust-analyzer.hover.actions.debug.enable": true,
+  "rust-analyzer.hover.actions.updateTest.enable": true,
+  "rust-analyzer.hover.maxSubstitutionLength": null,
+
+  "rust-analyzer.hover.memoryLayout.enable": true,
+  "rust-analyzer.hover.memoryLayout.alignment": "hexadecimal",
+  "rust-analyzer.hover.memoryLayout.offset": "hexadecimal",
+  "rust-analyzer.hover.memoryLayout.size": "both",
+  "rust-analyzer.hover.memoryLayout.niches": false,
+
+  "rust-analyzer.hover.show.enumVariants": 10,
+  "rust-analyzer.hover.show.fields": 10,
+  "rust-analyzer.hover.show.traitAssocItems": null,
+
+  // Related code highlighting
+  "rust-analyzer.highlightRelated.references.enable": true,
+  "rust-analyzer.highlightRelated.exitPoints.enable": true,
+  "rust-analyzer.highlightRelated.branchExitPoints.enable": true,
+  "rust-analyzer.highlightRelated.breakPoints.enable": true,
+  "rust-analyzer.highlightRelated.closureCaptures.enable": true,
+  "rust-analyzer.highlightRelated.yieldPoints.enable": true,
+
+  // Code assists
+  "rust-analyzer.assist.preferSelf": true,
+  "rust-analyzer.assist.emitMustUse": true,
+  "rust-analyzer.assist.expressionFillDefault": "todo",
+
+  // Tests and project analysis
+  "rust-analyzer.runnables.extraTestBinaryArgs": [
+    "--nocapture"
+  ],
+  "rust-analyzer.numThreads": null,
+  "rust-analyzer.interpret.tests": false
+}
