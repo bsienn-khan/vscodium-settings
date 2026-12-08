@@ -1,5 +1,12 @@
 
 {
+  "terminal.integrated.profiles.osx": {
+    "fish": {
+      "path": "/opt/homebrew/bin/fish"
+    }
+  },
+  "terminal.integrated.defaultProfile.osx": "fish",
+
   // ==========================================================
   // GO
   // ==========================================================
@@ -180,5 +187,6 @@
     "--nocapture"
   ],
   "rust-analyzer.numThreads": null,
-  "rust-analyzer.interpret.tests": false
+  "rust-analyzer.interpret.tests": false,
+  "terminal.external.linuxExec": ""
 }
